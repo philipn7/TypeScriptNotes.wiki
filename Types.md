@@ -10,4 +10,14 @@ Plain JavaScript is dynamically typed. Using types helps with error checking bef
 
 ## How do we define what type a value is?
 * Type annotations
+
+`const apples: number = 5;`
+```
+// Object literal - kind of like defining a Type inline.
+let point: {x: number; y: number} = {
+    x: 10,
+    y: 20
+}
+```
+
 * Type inference
