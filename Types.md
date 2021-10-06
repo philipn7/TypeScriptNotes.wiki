@@ -9,15 +9,33 @@ Every value in typescript has a type. `interface` is used to define new type.
 Plain JavaScript is dynamically typed. Using types helps with error checking before compilation and helps others better understand the code.
 
 ## How do we define what type a value is?
-* Type annotations
-
-`const apples: number = 5;`
+### Type annotations
 ```
+const apples: number = 5;
+
 // Object literal - kind of like defining a Type inline.
 let point: {x: number; y: number} = {
     x: 10,
     y: 20
 }
+
+// Function - `: (i: number) => void` part tells typescript the input/output of function
+const logNumber: (i: number) => void = (i: number) => {
+    console.log(i);
+};
 ```
 
-* Type inference
+### Type inference
+
+Happens when variable is declared and initialized on the same line.
+```
+const apples: number = 5;
+```
+
+## So when do we use type inference?
+**As much as we can.**
+
+We use Type annotation when:
+* a function returns the 'any' type and we need to clarify the value
+* we declare a variable on one line and then init on another
+* we want a variable to have a type that can't be inferred
