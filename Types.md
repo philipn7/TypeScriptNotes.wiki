@@ -8,3 +8,6 @@ Every value in typescript has a type. `interface` is used to define new type.
 
 Plain JavaScript is dynamically typed. Using types helps with error checking before compilation and helps others better understand the code.
 
+## How do we define what type a value is?
+* Type annotations
+* Type inference
