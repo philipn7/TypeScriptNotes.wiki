@@ -41,7 +41,7 @@ We use Type annotation when:
 * we declare a variable on one line and then init on another
 * we want a variable to have a type that can't be inferred
 
-# Functions Annotations
+## Functions Annotations
 * In this course, We will always set the return type in our functions. This catches the error of forgetting the return statement and it's type.
 ```
 const add = (a: number, b: number): number => {
