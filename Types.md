@@ -20,6 +20,7 @@ let point: {x: number; y: number} = {
 }
 
 // Function - `: (i: number) => void` part tells typescript the input/output of function
+// Cleaner declaration is shown below!
 const logNumber: (i: number) => void = (i: number) => {
     console.log(i);
 };
